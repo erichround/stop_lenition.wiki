@@ -14,7 +14,7 @@ To run the analysis the first time, use the command:
 
     analyse_stops()
 
-This will set up various files and also bandpass your sound files which can take a **long** time. In future -- if for example you've adjusted your TextGird annotations and want to rerun the analysis -- you can skip the bandpassing by using:
+This will set up various files and also bandpass your sound files which can take a _long_ time. In future -- if for example you've adjusted your TextGird annotations and want to rerun the analysis -- you can skip the bandpassing by using:
 
     analyse_stops(skip_bandpassing = TRUE)
 
