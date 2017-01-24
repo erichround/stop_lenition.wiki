@@ -14,8 +14,8 @@ To run the analysis the first time, use the command:
 
     analyse_stops()
 
-This will set up various files and also bandpass your sound files which can take a _long_ time. In future -- if for example you've adjusted your TextGird annotations and want to rerun the analysis -- you can skip the bandpassing by using:
+This will set up various files and also bandpass your sound files which can take a _long_ time. In future -- if for example you've adjusted your text grid annotations and want to rerun the analysis -- you can skip the bandpassing by using:
 
     analyse_stops(skip_bandpassing = TRUE)
 
-When the script runs it'll inform you of where its saved its work. Please read our paper of Gurindji stops for an account of the meaning of the output and how to interpret it. One output will be a new set of Praat textgrids in the "sound_data" directory called myfile_demarcated.TextGrid, which'll show you where the inferred edges of the stop are. Again, please see our paper for an account of the intended interpretation of these.
+When the script runs it'll inform you of where it's saved its work. Please read our paper of Gurindji stops for an account of the meaning of the output and how to interpret it. One output will be a new set of Praat textgrids in the "sound_data" directory called myfile_demarcated.TextGrid, which'll show you where the inferred edges of the stop are. Again, please see our paper for an account of the intended interpretation of these.
