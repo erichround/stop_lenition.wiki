@@ -2,7 +2,7 @@ Welcome to the stop_lenition wiki!
 
 # Very brief instructions
 
-Set up a directory along the lines of the example provided (here)[https://github.com/erichround/stop_lenition/example_directory_setup] in "example_directory_setup":
+Set up a directory along the lines of the example provided [here](https://github.com/erichround/stop_lenition/example_directory_setup) in "example_directory_setup":
 * have the stop_lenition.R file in one directory
 * inside that same directory, a subdirectory named "sound_data"
 * inside the sound_data directory, your .wav files and for each of them, a corresponding Praat textgrid
