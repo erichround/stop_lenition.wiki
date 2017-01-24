@@ -8,7 +8,7 @@ Set up a directory along the lines of the example provided [here](https://github
 * inside the sound_data directory, your .wav files and for each of them, a corresponding Praat textgrid
 * for each sound file named myfile.wav, your Praat textgrid file should be named myfile_origins.TextGrid
 * the textgrid should have a point tier names "origins"
-* points are placed at the very start of the stop, when intensity is just starting to fall -- see the examples provided 
+* points are placed at the very start of stops, when intensity is just starting to fall -- see the examples provided 
 
 To run the analysis the first time, use the command:
 
@@ -18,7 +18,7 @@ This will set up various files and also bandpass your sound files which can take
 
     analyse_stops(skip_bandpassing = TRUE)
 
-When the script runs it'll inform you of where it's saved its work. Please read our paper on Gurindji stops for an account of the meaning of the output and how to interpret it. One output will be a new set of Praat textgrids in the "sound_data" directory called myfile_demarcated.TextGrid, which'll show you where the inferred edges of the stop are. Again, please see our paper for an account of the intended interpretation of these.
+When the script runs it'll inform you of where it's saved its work. Please read our paper on Gurindji stops for an account of the meaning of the output and how to interpret it. One output will be a new set of Praat textgrids in the "sound_data" directory called myfile_demarcated.TextGrid, which'll show you where the inferred edges of the stops are. Again, please see our paper for an account of the intended interpretation of these.
 
 ### Heads-up regarding palatal stops
 In our paper we looked a labial, apical and velar stops and suggested an optimal frequency band for our method. Initial trials indicate it won't work for palatals, since they cause that frequency band to be relatively empty either side of them. To analyse palatals, we'd suggest using a frequency band that has high energy levels either side of the stop, e.g. 1800-2500Hz.
