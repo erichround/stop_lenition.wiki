@@ -23,3 +23,6 @@ When the script runs it'll inform you of where it's saved its work. Please read 
 
 ### Heads-up regarding palatal stops
 In our paper we looked a labial, apical and velar stops and suggested an optimal frequency band of 400-1200Hz for our method. Initial trials indicate this band is ill-suited for correctly demarcating palatals, since co-articulation causes it to be relatively empty either side of the stop. To analyse palatals, we'd suggest using a frequency band that has high energy levels either side of the stop, e.g. 1800-2500Hz.
+
+### Getting more control over parameters
+The code is set up so you can exert a lot of control over the various parameters, just as we did in the paper when assessing the method. Please look into the R code itself to do that.
