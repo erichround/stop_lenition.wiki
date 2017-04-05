@@ -8,7 +8,8 @@ Set up a directory along the lines of the example provided [here](https://github
 * inside the sound_data directory, your .wav files and for each of them, a corresponding Praat textgrid
 * for each sound file named myfile.wav, your Praat textgrid file should be named myfile_origins.TextGrid
 * the textgrid should have a point tier names "origins"
-* points are placed at the very start of stops, when intensity is just starting to fall -- see the examples provided 
+* points are placed at the very start of stops, when intensity is just starting to fall -- see the example files provided in this repository
+* make sure your file names do not contain spaces; file names which do will likely cause the script to fail 
 
 To run the analysis the first time, use the command:
 
