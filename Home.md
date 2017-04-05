@@ -11,7 +11,13 @@ Set up a directory along the lines of the example provided [here](https://github
 * points are placed at the very start of stops, when intensity is just starting to fall -- see the example files provided in this repository
 * make sure your file names do not contain spaces; file names which do will likely cause the script to fail 
 
-To run the analysis the first time, use the command:
+In R, set your working directory to the directory where stop_lenition.R is and type:
+
+    source("stop_lenition.R")
+
+At that point, you may need to install various packages. Once they're installed, try the command again and it should be successful.
+
+Now, to run the analysis the first time, use the command:
 
     analyse_stops()
 
