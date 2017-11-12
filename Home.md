@@ -10,6 +10,7 @@ Set up a directory along the lines of the example provided [here](https://github
 * the textgrid should have a point tier names "origins"
 * points are placed at the very start of stops, when intensity is just starting to fall -- see the example files provided in this repository
 * make sure your file names do not contain spaces; file names which do will likely cause the script to fail 
+* also make sure that none of your 'origin' points is less than 0.2s into the sound file; this 0.2s margin is necessary for the algorithm to search in; R will return an error and alert you to any files that don't satisfy this requirement
 
 In R, set your working directory to the directory where stop_lenition.R is and type:
 
