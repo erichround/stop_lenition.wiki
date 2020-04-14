@@ -7,7 +7,7 @@ Set up a directory along the lines of the example provided [here](https://github
 * inside that same directory, a subdirectory named "sound_data"
 * inside the sound_data directory, your .wav files and for each of them, a corresponding Praat textgrid
 * for each sound file named myfile.wav, your Praat textgrid file should be named myfile_origins.TextGrid
-* the textgrid should have a point tier names "origins"
+* the textgrid should have a point tier named "origins"
 * points are placed at the very start of stops, when intensity is just starting to fall -- see the example files provided in this repository
 * make sure your file names do not contain spaces; file names which do will likely cause the script to fail 
 * also make sure that none of your 'origin' points is less than 0.2s into the sound file; this 0.2s margin is necessary for the algorithm to search in; R will return an error and alert you to any files that don't satisfy this requirement
